@@ -17,9 +17,14 @@
 
 suppressMessages({
   library(data.table)
+  library(reticulate)
   library(MOFA2)
 })
 set.seed(42)
+## basilisk's bundled conda env segfaults on this host (aarch64 mac) during
+## Python connection -- use the system Python (mofapy2 installed via
+## `python3 -m pip install mofapy2`) instead, with use_basilisk=FALSE below
+use_python("/opt/anaconda3/bin/python3", required = TRUE)
 
 datadir <- "/Users/swetarai/THESIS_SWETA_28_MAY/Thesis_chapters/Research_05_multiomics_sexstratified/data"
 resdir  <- "/Users/swetarai/THESIS_SWETA_28_MAY/Thesis_chapters/Research_05_multiomics_sexstratified/results"
@@ -40,7 +45,7 @@ run_mofa_sex <- function(sex_label) {
   model_opts <- get_default_model_options(mofa_obj); model_opts$num_factors <- NFACTORS
   train_opts <- get_default_training_options(mofa_obj); train_opts$seed <- 42; train_opts$verbose <- FALSE
   mofa_obj <- prepare_mofa(mofa_obj, model_options = model_opts, training_options = train_opts)
-  mofa_fit <- tryCatch(run_mofa(mofa_obj, use_basilisk = TRUE, save_data = FALSE), error = function(e) {
+  mofa_fit <- tryCatch(run_mofa(mofa_obj, use_basilisk = FALSE, save_data = FALSE), error = function(e) {
     cat("  MOFA run_mofa failed:", conditionMessage(e), "\n"); NULL
   })
   if (is.null(mofa_fit)) return(NULL)

@@ -1,0 +1,621 @@
+Warning messages:
+1: package 'data.table' was built under R version 4.4.3 
+2: package 'reticulate' was built under R version 4.4.3 
+
+=== [FEMALE] MOFA+ : n=56 | 19 genes, 30 CpGs ===
+Creating MOFA object from a list of matrices (features as rows, sample as columns)...
+
+Checking data options...
+No data options specified, using default...
+Checking training options...
+Checking model options...
+Connecting to the mofapy2 python package using reticulate (use_basilisk = FALSE)... 
+    Please make sure to manually specify the right python binary when loading R with reticulate::use_python(..., force=TRUE) or the right conda environment with reticulate::use_condaenv(..., force=TRUE)
+    If you prefer to let us automatically install a conda environment with 'mofapy2' installed using the 'basilisk' package, please use the argument 'use_basilisk = TRUE'
+
+
+A module that was compiled using NumPy 1.x cannot be run in
+NumPy 2.0.2 as it may crash. To support both 1.x and 2.x
+versions of NumPy, modules must be compiled with NumPy 2.0.
+Some module may need to rebuild instead e.g. with 'pybind11>=2.12'.
+
+If you are a user of the module, the easiest solution will be to
+downgrade to 'numpy<2' or try to upgrade the affected module.
+We expect that some modules will need time to support NumPy 2.
+
+Traceback (most recent call last):  File "/Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/library/reticulate/python/rpytools/loader.py", line 122, in _find_and_load_hook
+    return _run_hook(name, _hook)
+  File "/Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/library/reticulate/python/rpytools/loader.py", line 96, in _run_hook
+    module = hook()
+  File "/Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/library/reticulate/python/rpytools/loader.py", line 120, in _hook
+    return _find_and_load(name, import_)
+  File "/opt/anaconda3/lib/python3.12/site-packages/mofapy2/run/entry_point.py", line 2, in <module>
+    import pandas as pd
+  File "/Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/library/reticulate/python/rpytools/loader.py", line 122, in _find_and_load_hook
+    return _run_hook(name, _hook)
+  File "/Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/library/reticulate/python/rpytools/loader.py", line 96, in _run_hook
+    module = hook()
+  File "/Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/library/reticulate/python/rpytools/loader.py", line 120, in _hook
+    return _find_and_load(name, import_)
+  File "/opt/anaconda3/lib/python3.12/site-packages/pandas/__init__.py", line 49, in <module>
+    from pandas.core.api import (
+  File "/Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/library/reticulate/python/rpytools/loader.py", line 122, in _find_and_load_hook
+    return _run_hook(name, _hook)
+  File "/Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/library/reticulate/python/rpytools/loader.py", line 96, in _run_hook
+    module = hook()
+  File "/Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/library/reticulate/python/rpytools/loader.py", line 120, in _hook
+    return _find_and_load(name, import_)
+  File "/opt/anaconda3/lib/python3.12/site-packages/pandas/core/api.py", line 28, in <module>
+    from pandas.core.arrays import Categorical
+  File "/Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/library/reticulate/python/rpytools/loader.py", line 122, in _find_and_load_hook
+    return _run_hook(name, _hook)
+  File "/Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/library/reticulate/python/rpytools/loader.py", line 96, in _run_hook
+    module = hook()
+  File "/Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/library/reticulate/python/rpytools/loader.py", line 120, in _hook
+    return _find_and_load(name, import_)
+  File "/opt/anaconda3/lib/python3.12/site-packages/pandas/core/arrays/__init__.py", line 1, in <module>
+    from pandas.core.arrays.arrow import ArrowExtensionArray
+  File "/Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/library/reticulate/python/rpytools/loader.py", line 122, in _find_and_load_hook
+    return _run_hook(name, _hook)
+  File "/Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/library/reticulate/python/rpytools/loader.py", line 96, in _run_hook
+    module = hook()
+  File "/Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/library/reticulate/python/rpytools/loader.py", line 120, in _hook
+    return _find_and_load(name, import_)
+  File "/opt/anaconda3/lib/python3.12/site-packages/pandas/core/arrays/arrow/__init__.py", line 5, in <module>
+    from pandas.core.arrays.arrow.array import ArrowExtensionArray
+  File "/Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/library/reticulate/python/rpytools/loader.py", line 122, in _find_and_load_hook
+    return _run_hook(name, _hook)
+  File "/Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/library/reticulate/python/rpytools/loader.py", line 96, in _run_hook
+    module = hook()
+  File "/Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/library/reticulate/python/rpytools/loader.py", line 120, in _hook
+    return _find_and_load(name, import_)
+  File "/opt/anaconda3/lib/python3.12/site-packages/pandas/core/arrays/arrow/array.py", line 53, in <module>
+    from pandas.core import (
+  File "/Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/library/reticulate/python/rpytools/loader.py", line 122, in _find_and_load_hook
+    return _run_hook(name, _hook)
+  File "/Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/library/reticulate/python/rpytools/loader.py", line 96, in _run_hook
+    module = hook()
+  File "/Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/library/reticulate/python/rpytools/loader.py", line 120, in _hook
+    return _find_and_load(name, import_)
+  File "/opt/anaconda3/lib/python3.12/site-packages/pandas/core/ops/__init__.py", line 8, in <module>
+    from pandas.core.ops.array_ops import (
+  File "/Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/library/reticulate/python/rpytools/loader.py", line 122, in _find_and_load_hook
+    return _run_hook(name, _hook)
+  File "/Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/library/reticulate/python/rpytools/loader.py", line 96, in _run_hook
+    module = hook()
+  File "/Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/library/reticulate/python/rpytools/loader.py", line 120, in _hook
+    return _find_and_load(name, import_)
+  File "/opt/anaconda3/lib/python3.12/site-packages/pandas/core/ops/array_ops.py", line 56, in <module>
+    from pandas.core.computation import expressions
+  File "/Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/library/reticulate/python/rpytools/loader.py", line 122, in _find_and_load_hook
+    return _run_hook(name, _hook)
+  File "/Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/library/reticulate/python/rpytools/loader.py", line 96, in _run_hook
+    module = hook()
+  File "/Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/library/reticulate/python/rpytools/loader.py", line 120, in _hook
+    return _find_and_load(name, import_)
+  File "/opt/anaconda3/lib/python3.12/site-packages/pandas/core/computation/expressions.py", line 21, in <module>
+    from pandas.core.computation.check import NUMEXPR_INSTALLED
+  File "/Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/library/reticulate/python/rpytools/loader.py", line 122, in _find_and_load_hook
+    return _run_hook(name, _hook)
+  File "/Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/library/reticulate/python/rpytools/loader.py", line 96, in _run_hook
+    module = hook()
+  File "/Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/library/reticulate/python/rpytools/loader.py", line 120, in _hook
+    return _find_and_load(name, import_)
+  File "/opt/anaconda3/lib/python3.12/site-packages/pandas/core/computation/check.py", line 5, in <module>
+    ne = import_optional_dependency("numexpr", errors="warn")
+  File "/opt/anaconda3/lib/python3.12/site-packages/pandas/compat/_optional.py", line 135, in import_optional_dependency
+    module = importlib.import_module(name)
+  File "/opt/anaconda3/lib/python3.12/importlib/__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "/Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/library/reticulate/python/rpytools/loader.py", line 122, in _find_and_load_hook
+    return _run_hook(name, _hook)
+  File "/Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/library/reticulate/python/rpytools/loader.py", line 96, in _run_hook
+    module = hook()
+  File "/Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/library/reticulate/python/rpytools/loader.py", line 120, in _hook
+    return _find_and_load(name, import_)
+  File "/opt/anaconda3/lib/python3.12/site-packages/numexpr/__init__.py", line 24, in <module>
+    from numexpr.interpreter import MAX_THREADS, use_vml, __BLOCK_SIZE1__
+  File "/Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/library/reticulate/python/rpytools/loader.py", line 122, in _find_and_load_hook
+    return _run_hook(name, _hook)
+  File "/Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/library/reticulate/python/rpytools/loader.py", line 96, in _run_hook
+    module = hook()
+  File "/Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/library/reticulate/python/rpytools/loader.py", line 120, in _hook
+    return _find_and_load(name, import_)
+AttributeError: _ARRAY_API not found
+
+A module that was compiled using NumPy 1.x cannot be run in
+NumPy 2.0.2 as it may crash. To support both 1.x and 2.x
+versions of NumPy, modules must be compiled with NumPy 2.0.
+Some module may need to rebuild instead e.g. with 'pybind11>=2.12'.
+
+If you are a user of the module, the easiest solution will be to
+downgrade to 'numpy<2' or try to upgrade the affected module.
+We expect that some modules will need time to support NumPy 2.
+
+Traceback (most recent call last):  File "/Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/library/reticulate/python/rpytools/loader.py", line 122, in _find_and_load_hook
+    return _run_hook(name, _hook)
+  File "/Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/library/reticulate/python/rpytools/loader.py", line 96, in _run_hook
+    module = hook()
+  File "/Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/library/reticulate/python/rpytools/loader.py", line 120, in _hook
+    return _find_and_load(name, import_)
+  File "/opt/anaconda3/lib/python3.12/site-packages/mofapy2/run/entry_point.py", line 2, in <module>
+    import pandas as pd
+  File "/Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/library/reticulate/python/rpytools/loader.py", line 122, in _find_and_load_hook
+    return _run_hook(name, _hook)
+  File "/Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/library/reticulate/python/rpytools/loader.py", line 96, in _run_hook
+    module = hook()
+  File "/Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/library/reticulate/python/rpytools/loader.py", line 120, in _hook
+    return _find_and_load(name, import_)
+  File "/opt/anaconda3/lib/python3.12/site-packages/pandas/__init__.py", line 49, in <module>
+    from pandas.core.api import (
+  File "/Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/library/reticulate/python/rpytools/loader.py", line 122, in _find_and_load_hook
+    return _run_hook(name, _hook)
+  File "/Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/library/reticulate/python/rpytools/loader.py", line 96, in _run_hook
+    module = hook()
+  File "/Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/library/reticulate/python/rpytools/loader.py", line 120, in _hook
+    return _find_and_load(name, import_)
+  File "/opt/anaconda3/lib/python3.12/site-packages/pandas/core/api.py", line 28, in <module>
+    from pandas.core.arrays import Categorical
+  File "/Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/library/reticulate/python/rpytools/loader.py", line 122, in _find_and_load_hook
+    return _run_hook(name, _hook)
+  File "/Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/library/reticulate/python/rpytools/loader.py", line 96, in _run_hook
+    module = hook()
+  File "/Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/library/reticulate/python/rpytools/loader.py", line 120, in _hook
+    return _find_and_load(name, import_)
+  File "/opt/anaconda3/lib/python3.12/site-packages/pandas/core/arrays/__init__.py", line 1, in <module>
+    from pandas.core.arrays.arrow import ArrowExtensionArray
+  File "/Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/library/reticulate/python/rpytools/loader.py", line 122, in _find_and_load_hook
+    return _run_hook(name, _hook)
+  File "/Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/library/reticulate/python/rpytools/loader.py", line 96, in _run_hook
+    module = hook()
+  File "/Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/library/reticulate/python/rpytools/loader.py", line 120, in _hook
+    return _find_and_load(name, import_)
+  File "/opt/anaconda3/lib/python3.12/site-packages/pandas/core/arrays/arrow/__init__.py", line 5, in <module>
+    from pandas.core.arrays.arrow.array import ArrowExtensionArray
+  File "/Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/library/reticulate/python/rpytools/loader.py", line 122, in _find_and_load_hook
+    return _run_hook(name, _hook)
+  File "/Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/library/reticulate/python/rpytools/loader.py", line 96, in _run_hook
+    module = hook()
+  File "/Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/library/reticulate/python/rpytools/loader.py", line 120, in _hook
+    return _find_and_load(name, import_)
+  File "/opt/anaconda3/lib/python3.12/site-packages/pandas/core/arrays/arrow/array.py", line 67, in <module>
+    from pandas.core.arrays.masked import BaseMaskedArray
+  File "/Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/library/reticulate/python/rpytools/loader.py", line 122, in _find_and_load_hook
+    return _run_hook(name, _hook)
+  File "/Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/library/reticulate/python/rpytools/loader.py", line 96, in _run_hook
+    module = hook()
+  File "/Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/library/reticulate/python/rpytools/loader.py", line 120, in _hook
+    return _find_and_load(name, import_)
+  File "/opt/anaconda3/lib/python3.12/site-packages/pandas/core/arrays/masked.py", line 61, in <module>
+    from pandas.core import (
+  File "/Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/library/reticulate/python/rpytools/loader.py", line 122, in _find_and_load_hook
+    return _run_hook(name, _hook)
+  File "/Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/library/reticulate/python/rpytools/loader.py", line 96, in _run_hook
+    module = hook()
+  File "/Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/library/reticulate/python/rpytools/loader.py", line 120, in _hook
+    return _find_and_load(name, import_)
+  File "/opt/anaconda3/lib/python3.12/site-packages/pandas/core/nanops.py", line 52, in <module>
+    bn = import_optional_dependency("bottleneck", errors="warn")
+  File "/opt/anaconda3/lib/python3.12/site-packages/pandas/compat/_optional.py", line 135, in import_optional_dependency
+    module = importlib.import_module(name)
+  File "/opt/anaconda3/lib/python3.12/importlib/__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+  File "/Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/library/reticulate/python/rpytools/loader.py", line 122, in _find_and_load_hook
+    return _run_hook(name, _hook)
+  File "/Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/library/reticulate/python/rpytools/loader.py", line 96, in _run_hook
+    module = hook()
+  File "/Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/library/reticulate/python/rpytools/loader.py", line 120, in _hook
+    return _find_and_load(name, import_)
+  File "/opt/anaconda3/lib/python3.12/site-packages/bottleneck/__init__.py", line 7, in <module>
+    from .move import (move_argmax, move_argmin, move_max, move_mean, move_median,
+  File "/Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/library/reticulate/python/rpytools/loader.py", line 122, in _find_and_load_hook
+    return _run_hook(name, _hook)
+  File "/Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/library/reticulate/python/rpytools/loader.py", line 96, in _run_hook
+    module = hook()
+  File "/Library/Frameworks/R.framework/Versions/4.4-arm64/Resources/library/reticulate/python/rpytools/loader.py", line 120, in _hook
+    return _find_and_load(name, import_)
+Traceback (most recent call last):
+  File "/opt/anaconda3/lib/python3.12/site-packages/numpy/core/_multiarray_umath.py", line 44, in __getattr__
+    raise ImportError(msg)
+ImportError: 
+A module that was compiled using NumPy 1.x cannot be run in
+NumPy 2.0.2 as it may crash. To support both 1.x and 2.x
+versions of NumPy, modules must be compiled with NumPy 2.0.
+Some module may need to rebuild instead e.g. with 'pybind11>=2.12'.
+
+If you are a user of the module, the easiest solution will be to
+downgrade to 'numpy<2' or try to upgrade the affected module.
+We expect that some modules will need time to support NumPy 2.
+
+
+
+        #########################################################
+        ###           __  __  ____  ______                    ### 
+        ###          |  \/  |/ __ \|  ____/\    _             ### 
+        ###          | \  / | |  | | |__ /  \ _| |_           ### 
+        ###          | |\/| | |  | |  __/ /\ \_   _|          ###
+        ###          | |  | | |__| | | / ____ \|_|            ###
+        ###          |_|  |_|\____/|_|/_/    \_\              ###
+        ###                                                   ### 
+        ######################################################### 
+         
+
+
+use_float32 set to True: replacing float64 arrays by float32 arrays to speed up computations...
+
+Successfully loaded view='expression' group='group1' with N=56 samples and D=19 features...
+Successfully loaded view='methylation' group='group1' with N=56 samples and D=30 features...
+
+
+Model options:
+- Automatic Relevance Determination prior on the factors: False
+- Automatic Relevance Determination prior on the weights: True
+- Spike-and-slab prior on the factors: False
+- Spike-and-slab prior on the weights: False
+Likelihoods:
+- View 0 (expression): gaussian
+- View 1 (methylation): gaussian
+
+
+
+
+######################################
+## Training the model with seed 42 ##
+######################################
+
+
+ELBO before training: -12871.12 
+
+Iteration 1: time=0.00, ELBO=-3299.18, deltaELBO=9571.937 (74.36756691%), Factors=5
+Iteration 2: time=0.00, Factors=5
+Iteration 3: time=0.00, Factors=5
+Iteration 4: time=0.00, Factors=5
+Iteration 5: time=0.00, Factors=5
+Iteration 6: time=0.00, ELBO=-2885.82, deltaELBO=413.361 (3.21154048%), Factors=5
+Iteration 7: time=0.00, Factors=5
+Iteration 8: time=0.00, Factors=5
+Iteration 9: time=0.00, Factors=5
+Iteration 10: time=0.00, Factors=5
+Iteration 11: time=0.00, ELBO=-2854.21, deltaELBO=31.605 (0.24555222%), Factors=5
+Iteration 12: time=0.00, Factors=5
+Iteration 13: time=0.00, Factors=5
+Iteration 14: time=0.00, Factors=5
+Iteration 15: time=0.00, Factors=5
+Iteration 16: time=0.00, ELBO=-2842.72, deltaELBO=11.499 (0.08933873%), Factors=5
+Iteration 17: time=0.00, Factors=5
+Iteration 18: time=0.00, Factors=5
+Iteration 19: time=0.00, Factors=5
+Iteration 20: time=0.00, Factors=5
+Iteration 21: time=0.00, ELBO=-2839.25, deltaELBO=3.465 (0.02691919%), Factors=5
+Iteration 22: time=0.00, Factors=5
+Iteration 23: time=0.00, Factors=5
+Iteration 24: time=0.00, Factors=5
+Iteration 25: time=0.00, Factors=5
+Iteration 26: time=0.00, ELBO=-2837.58, deltaELBO=1.673 (0.01300098%), Factors=5
+Iteration 27: time=0.00, Factors=5
+Iteration 28: time=0.00, Factors=5
+Iteration 29: time=0.00, Factors=5
+Iteration 30: time=0.00, Factors=5
+Iteration 31: time=0.00, ELBO=-2836.57, deltaELBO=1.012 (0.00786184%), Factors=5
+Iteration 32: time=0.00, Factors=5
+Iteration 33: time=0.00, Factors=5
+Iteration 34: time=0.00, Factors=5
+Iteration 35: time=0.00, Factors=5
+Iteration 36: time=0.00, ELBO=-2835.88, deltaELBO=0.681 (0.00528946%), Factors=5
+Iteration 37: time=0.00, Factors=5
+Iteration 38: time=0.00, Factors=5
+Iteration 39: time=0.00, Factors=5
+Iteration 40: time=0.00, Factors=5
+Iteration 41: time=0.00, ELBO=-2835.40, deltaELBO=0.488 (0.00378977%), Factors=5
+Iteration 42: time=0.00, Factors=5
+Iteration 43: time=0.00, Factors=5
+Iteration 44: time=0.00, Factors=5
+Iteration 45: time=0.00, Factors=5
+Iteration 46: time=0.00, ELBO=-2835.03, deltaELBO=0.367 (0.00284930%), Factors=5
+Iteration 47: time=0.00, Factors=5
+Iteration 48: time=0.00, Factors=5
+Iteration 49: time=0.00, Factors=5
+Iteration 50: time=0.00, Factors=5
+Iteration 51: time=0.00, ELBO=-2834.74, deltaELBO=0.285 (0.00221709%), Factors=5
+Iteration 52: time=0.00, Factors=5
+Iteration 53: time=0.00, Factors=5
+Iteration 54: time=0.00, Factors=5
+Iteration 55: time=0.00, Factors=5
+Iteration 56: time=0.00, ELBO=-2834.52, deltaELBO=0.228 (0.00176963%), Factors=5
+Iteration 57: time=0.00, Factors=5
+Iteration 58: time=0.00, Factors=5
+Iteration 59: time=0.00, Factors=5
+Iteration 60: time=0.00, Factors=5
+Iteration 61: time=0.00, ELBO=-2834.33, deltaELBO=0.187 (0.00144956%), Factors=5
+Iteration 62: time=0.00, Factors=5
+Iteration 63: time=0.00, Factors=5
+Iteration 64: time=0.00, Factors=5
+Iteration 65: time=0.00, Factors=5
+Iteration 66: time=0.00, ELBO=-2834.18, deltaELBO=0.154 (0.00119771%), Factors=5
+Iteration 67: time=0.00, Factors=5
+Iteration 68: time=0.00, Factors=5
+Iteration 69: time=0.00, Factors=5
+Iteration 70: time=0.00, Factors=5
+Iteration 71: time=0.00, ELBO=-2834.05, deltaELBO=0.131 (0.00101506%), Factors=5
+Iteration 72: time=0.00, Factors=5
+Iteration 73: time=0.00, Factors=5
+Iteration 74: time=0.00, Factors=5
+Iteration 75: time=0.00, Factors=5
+Iteration 76: time=0.00, ELBO=-2833.93, deltaELBO=0.112 (0.00086979%), Factors=5
+Iteration 77: time=0.00, Factors=5
+Iteration 78: time=0.00, Factors=5
+Iteration 79: time=0.00, Factors=5
+Iteration 80: time=0.00, Factors=5
+Iteration 81: time=0.00, ELBO=-2833.84, deltaELBO=0.097 (0.00075174%), Factors=5
+Iteration 82: time=0.00, Factors=5
+Iteration 83: time=0.00, Factors=5
+Iteration 84: time=0.00, Factors=5
+Iteration 85: time=0.00, Factors=5
+Iteration 86: time=0.00, ELBO=-2833.75, deltaELBO=0.084 (0.00065506%), Factors=5
+Iteration 87: time=0.00, Factors=5
+Iteration 88: time=0.00, Factors=5
+Iteration 89: time=0.00, Factors=5
+Iteration 90: time=0.00, Factors=5
+Iteration 91: time=0.00, ELBO=-2833.68, deltaELBO=0.074 (0.00057792%), Factors=5
+Iteration 92: time=0.00, Factors=5
+Iteration 93: time=0.00, Factors=5
+Iteration 94: time=0.00, Factors=5
+Iteration 95: time=0.00, Factors=5
+Iteration 96: time=0.00, ELBO=-2833.61, deltaELBO=0.066 (0.00051101%), Factors=5
+Iteration 97: time=0.00, Factors=5
+Iteration 98: time=0.00, Factors=5
+Iteration 99: time=0.00, Factors=5
+Iteration 100: time=0.00, Factors=5
+Iteration 101: time=0.00, ELBO=-2833.55, deltaELBO=0.059 (0.00045979%), Factors=5
+Iteration 102: time=0.00, Factors=5
+Iteration 103: time=0.00, Factors=5
+Iteration 104: time=0.00, Factors=5
+Iteration 105: time=0.00, Factors=5
+Iteration 106: time=0.00, ELBO=-2833.50, deltaELBO=0.053 (0.00041089%), Factors=5
+
+Converged!
+
+
+
+#######################
+## Training finished ##
+#######################
+
+
+Saving model in /var/folders/v_/dyrfqm3s1xv4w6jlpr0vgc280000gn/T//RtmpP54tn4/mofa_20260805-104548.hdf5...
+3 factors were found to explain no variance and they were removed for downstream analysis. You can disable this option by setting load_model(..., remove_inactive_factors = FALSE)
+Warning messages:
+1: In run_mofa(mofa_obj, use_basilisk = FALSE, save_data = FALSE) :
+  No output filename provided. Using /var/folders/v_/dyrfqm3s1xv4w6jlpr0vgc280000gn/T//RtmpP54tn4/mofa_20260805-104548.hdf5 to store the trained model.
+
+
+2: In run_mofa(mofa_obj, use_basilisk = FALSE, save_data = FALSE) :
+  The latest mofapy2 version is 0.7.0, you are using 0.7.4. Please upgrade with 'pip install mofapy2'
+
+=== [MALE] MOFA+ : n=23 | 23 genes, 18 CpGs ===
+Creating MOFA object from a list of matrices (features as rows, sample as columns)...
+
+Checking data options...
+No data options specified, using default...
+Checking training options...
+Checking model options...
+Connecting to the mofapy2 python package using reticulate (use_basilisk = FALSE)... 
+    Please make sure to manually specify the right python binary when loading R with reticulate::use_python(..., force=TRUE) or the right conda environment with reticulate::use_condaenv(..., force=TRUE)
+    If you prefer to let us automatically install a conda environment with 'mofapy2' installed using the 'basilisk' package, please use the argument 'use_basilisk = TRUE'
+
+
+        #########################################################
+        ###           __  __  ____  ______                    ### 
+        ###          |  \/  |/ __ \|  ____/\    _             ### 
+        ###          | \  / | |  | | |__ /  \ _| |_           ### 
+        ###          | |\/| | |  | |  __/ /\ \_   _|          ###
+        ###          | |  | | |__| | | / ____ \|_|            ###
+        ###          |_|  |_|\____/|_|/_/    \_\              ###
+        ###                                                   ### 
+        ######################################################### 
+         
+
+
+use_float32 set to True: replacing float64 arrays by float32 arrays to speed up computations...
+
+Successfully loaded view='expression' group='group1' with N=23 samples and D=23 features...
+Successfully loaded view='methylation' group='group1' with N=23 samples and D=18 features...
+
+
+Model options:
+- Automatic Relevance Determination prior on the factors: False
+- Automatic Relevance Determination prior on the weights: True
+- Spike-and-slab prior on the factors: False
+- Spike-and-slab prior on the weights: False
+Likelihoods:
+- View 0 (expression): gaussian
+- View 1 (methylation): gaussian
+
+
+
+
+######################################
+## Training the model with seed 42 ##
+######################################
+
+
+ELBO before training: -4984.44 
+
+Iteration 1: time=0.00, ELBO=-1377.70, deltaELBO=3606.740 (72.35991426%), Factors=5
+Iteration 2: time=0.00, Factors=5
+Iteration 3: time=0.00, Factors=5
+Iteration 4: time=0.00, Factors=5
+Iteration 5: time=0.00, Factors=5
+Iteration 6: time=0.00, ELBO=-1116.79, deltaELBO=260.911 (5.23450220%), Factors=5
+Iteration 7: time=0.00, Factors=5
+Iteration 8: time=0.00, Factors=5
+Iteration 9: time=0.00, Factors=5
+Iteration 10: time=0.00, Factors=5
+Iteration 11: time=0.00, ELBO=-1085.47, deltaELBO=31.328 (0.62851359%), Factors=5
+Iteration 12: time=0.00, Factors=5
+Iteration 13: time=0.00, Factors=5
+Iteration 14: time=0.00, Factors=5
+Iteration 15: time=0.00, Factors=5
+Iteration 16: time=0.00, ELBO=-1067.45, deltaELBO=18.017 (0.36147342%), Factors=5
+Iteration 17: time=0.00, Factors=5
+Iteration 18: time=0.00, Factors=5
+Iteration 19: time=0.00, Factors=5
+Iteration 20: time=0.00, Factors=5
+Iteration 21: time=0.00, ELBO=-1059.86, deltaELBO=7.584 (0.15215123%), Factors=5
+Iteration 22: time=0.00, Factors=5
+Iteration 23: time=0.00, Factors=5
+Iteration 24: time=0.00, Factors=5
+Iteration 25: time=0.00, Factors=5
+Iteration 26: time=0.00, ELBO=-1057.20, deltaELBO=2.669 (0.05354456%), Factors=5
+Iteration 27: time=0.00, Factors=5
+Iteration 28: time=0.00, Factors=5
+Iteration 29: time=0.00, Factors=5
+Iteration 30: time=0.00, Factors=5
+Iteration 31: time=0.00, ELBO=-1055.87, deltaELBO=1.327 (0.02662905%), Factors=5
+Iteration 32: time=0.00, Factors=5
+Iteration 33: time=0.00, Factors=5
+Iteration 34: time=0.00, Factors=5
+Iteration 35: time=0.00, Factors=5
+Iteration 36: time=0.00, ELBO=-1055.06, deltaELBO=0.808 (0.01621837%), Factors=5
+Iteration 37: time=0.00, Factors=5
+Iteration 38: time=0.00, Factors=5
+Iteration 39: time=0.00, Factors=5
+Iteration 40: time=0.00, Factors=5
+Iteration 41: time=0.00, ELBO=-1054.52, deltaELBO=0.542 (0.01088008%), Factors=5
+Iteration 42: time=0.00, Factors=5
+Iteration 43: time=0.00, Factors=5
+Iteration 44: time=0.00, Factors=5
+Iteration 45: time=0.00, Factors=5
+Iteration 46: time=0.00, ELBO=-1054.13, deltaELBO=0.387 (0.00777158%), Factors=5
+Iteration 47: time=0.00, Factors=5
+Iteration 48: time=0.00, Factors=5
+Iteration 49: time=0.00, Factors=5
+Iteration 50: time=0.00, Factors=5
+Iteration 51: time=0.00, ELBO=-1053.84, deltaELBO=0.290 (0.00581423%), Factors=5
+Iteration 52: time=0.00, Factors=5
+Iteration 53: time=0.00, Factors=5
+Iteration 54: time=0.00, Factors=5
+Iteration 55: time=0.00, Factors=5
+Iteration 56: time=0.00, ELBO=-1053.62, deltaELBO=0.225 (0.00451531%), Factors=5
+Iteration 57: time=0.00, Factors=5
+Iteration 58: time=0.00, Factors=5
+Iteration 59: time=0.00, Factors=5
+Iteration 60: time=0.00, Factors=5
+Iteration 61: time=0.00, ELBO=-1053.44, deltaELBO=0.179 (0.00359544%), Factors=5
+Iteration 62: time=0.00, Factors=5
+Iteration 63: time=0.00, Factors=5
+Iteration 64: time=0.00, Factors=5
+Iteration 65: time=0.00, Factors=5
+Iteration 66: time=0.00, ELBO=-1053.29, deltaELBO=0.146 (0.00293270%), Factors=5
+Iteration 67: time=0.00, Factors=5
+Iteration 68: time=0.00, Factors=5
+Iteration 69: time=0.00, Factors=5
+Iteration 70: time=0.00, Factors=5
+Iteration 71: time=0.00, ELBO=-1053.17, deltaELBO=0.122 (0.00244009%), Factors=5
+Iteration 72: time=0.00, Factors=5
+Iteration 73: time=0.00, Factors=5
+Iteration 74: time=0.00, Factors=5
+Iteration 75: time=0.00, Factors=5
+Iteration 76: time=0.00, ELBO=-1053.07, deltaELBO=0.102 (0.00205550%), Factors=5
+Iteration 77: time=0.00, Factors=5
+Iteration 78: time=0.00, Factors=5
+Iteration 79: time=0.00, Factors=5
+Iteration 80: time=0.00, Factors=5
+Iteration 81: time=0.00, ELBO=-1052.98, deltaELBO=0.088 (0.00175769%), Factors=5
+Iteration 82: time=0.00, Factors=5
+Iteration 83: time=0.00, Factors=5
+Iteration 84: time=0.00, Factors=5
+Iteration 85: time=0.00, Factors=5
+Iteration 86: time=0.00, ELBO=-1052.90, deltaELBO=0.076 (0.00152190%), Factors=5
+Iteration 87: time=0.00, Factors=5
+Iteration 88: time=0.00, Factors=5
+Iteration 89: time=0.00, Factors=5
+Iteration 90: time=0.00, Factors=5
+Iteration 91: time=0.00, ELBO=-1052.84, deltaELBO=0.066 (0.00132486%), Factors=5
+Iteration 92: time=0.00, Factors=5
+Iteration 93: time=0.00, Factors=5
+Iteration 94: time=0.00, Factors=5
+Iteration 95: time=0.00, Factors=5
+Iteration 96: time=0.00, ELBO=-1052.78, deltaELBO=0.058 (0.00117064%), Factors=5
+Iteration 97: time=0.00, Factors=5
+Iteration 98: time=0.00, Factors=5
+Iteration 99: time=0.00, Factors=5
+Iteration 100: time=0.00, Factors=5
+Iteration 101: time=0.00, ELBO=-1052.73, deltaELBO=0.052 (0.00103417%), Factors=5
+Iteration 102: time=0.00, Factors=5
+Iteration 103: time=0.00, Factors=5
+Iteration 104: time=0.00, Factors=5
+Iteration 105: time=0.00, Factors=5
+Iteration 106: time=0.00, ELBO=-1052.68, deltaELBO=0.046 (0.00092593%), Factors=5
+Iteration 107: time=0.00, Factors=5
+Iteration 108: time=0.00, Factors=5
+Iteration 109: time=0.00, Factors=5
+Iteration 110: time=0.00, Factors=5
+Iteration 111: time=0.00, ELBO=-1052.64, deltaELBO=0.041 (0.00082906%), Factors=5
+Iteration 112: time=0.00, Factors=5
+Iteration 113: time=0.00, Factors=5
+Iteration 114: time=0.00, Factors=5
+Iteration 115: time=0.00, Factors=5
+Iteration 116: time=0.00, ELBO=-1052.60, deltaELBO=0.038 (0.00075540%), Factors=5
+Iteration 117: time=0.00, Factors=5
+Iteration 118: time=0.00, Factors=5
+Iteration 119: time=0.00, Factors=5
+Iteration 120: time=0.00, Factors=5
+Iteration 121: time=0.00, ELBO=-1052.57, deltaELBO=0.034 (0.00067889%), Factors=5
+Iteration 122: time=0.00, Factors=5
+Iteration 123: time=0.00, Factors=5
+Iteration 124: time=0.00, Factors=5
+Iteration 125: time=0.00, Factors=5
+Iteration 126: time=0.00, ELBO=-1052.54, deltaELBO=0.031 (0.00062294%), Factors=5
+Iteration 127: time=0.00, Factors=5
+Iteration 128: time=0.00, Factors=5
+Iteration 129: time=0.00, Factors=5
+Iteration 130: time=0.00, Factors=5
+Iteration 131: time=0.00, ELBO=-1052.51, deltaELBO=0.028 (0.00056569%), Factors=5
+Iteration 132: time=0.00, Factors=5
+Iteration 133: time=0.00, Factors=5
+Iteration 134: time=0.00, Factors=5
+Iteration 135: time=0.00, Factors=5
+Iteration 136: time=0.00, ELBO=-1052.48, deltaELBO=0.026 (0.00052501%), Factors=5
+Iteration 137: time=0.00, Factors=5
+Iteration 138: time=0.00, Factors=5
+Iteration 139: time=0.00, Factors=5
+Iteration 140: time=0.00, Factors=5
+Iteration 141: time=0.00, ELBO=-1052.46, deltaELBO=0.024 (0.00048140%), Factors=5
+Iteration 142: time=0.00, Factors=5
+Iteration 143: time=0.00, Factors=5
+Iteration 144: time=0.00, Factors=5
+Iteration 145: time=0.00, Factors=5
+Iteration 146: time=0.00, ELBO=-1052.44, deltaELBO=0.022 (0.00043868%), Factors=5
+
+Converged!
+
+
+
+#######################
+## Training finished ##
+#######################
+
+
+Saving model in /var/folders/v_/dyrfqm3s1xv4w6jlpr0vgc280000gn/T//RtmpP54tn4/mofa_20260805-104553.hdf5...
+2 factors were found to explain no variance and they were removed for downstream analysis. You can disable this option by setting load_model(..., remove_inactive_factors = FALSE)
+Warning messages:
+1: In run_mofa(mofa_obj, use_basilisk = FALSE, save_data = FALSE) :
+  No output filename provided. Using /var/folders/v_/dyrfqm3s1xv4w6jlpr0vgc280000gn/T//RtmpP54tn4/mofa_20260805-104553.hdf5 to store the trained model.
+
+
+2: In run_mofa(mofa_obj, use_basilisk = FALSE, save_data = FALSE) :
+  The latest mofapy2 version is 0.7.0, you are using 0.7.4. Please upgrade with 'pip install mofapy2'
+
+=== MOFA+ factor <-> response association (drug+RF+anti-CCP-adjusted) ===
+      sex  factor ve_expression ve_methylation    estimate   p_value     p_fdr
+   <char>  <char>         <num>          <num>       <num>     <num>     <num>
+1: FEMALE Factor2    1.07216239     8.97402167 -0.09636835 0.7604622 0.9567586
+2: FEMALE Factor1   15.05075693     0.03064275  0.01655794 0.9567586 0.9567586
+3:   MALE Factor1   24.83991981     0.05288124  0.67242565 0.1622424 0.3802474
+4:   MALE Factor2    0.06022453    12.15083003 -0.62676904 0.3121896 0.3802474
+5:   MALE Factor3    8.35443139     0.07594824 -0.43769542 0.3802474 0.3802474
+
+0 / 5 factor tests nominally significant (p<0.05); 0 survive FDR<0.10
+
+Done.
