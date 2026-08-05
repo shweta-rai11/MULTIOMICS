@@ -1,0 +1,1514 @@
+Warning messages:
+1: package 'data.table' was built under R version 4.4.3 
+2: package 'lattice' was built under R version 4.4.3 
+3: package 'ggplot2' was built under R version 4.4.3 
+CONFIG: TUNE_FOLDS= 5  TUNE_NREPEAT= 1  NPERM= 100  PERM_FOLDS= 3  MC_CORES= 8 
+=== Fitting FEMALE model ===
+
+=== [ FEMALE ] n = 56 | tuning keepX over full feature space ( 18333 genes, 596166 CpGs ) ===
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+
+You have provided a sequence of keepX of length: 2 for block expression and 2 for block methylation.
+This results in 4 models being fitted for each component and each nrepeat, this may take some time to run, be patient!
+  tuning took 3.1 min
+  chosen keepX: expression=[20,100]; methylation=[20,100] 
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+  running exact LOOCV ( 56 folds) ...
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+  LOOCV took 13.8 min | observed LOOCV BER (comp 2 ): 0.534 
+R(3282) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+R(3283) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+R(3284) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+  running 100 label permutations ( 3 -fold CV each, 8 cores) ...
+R(3321) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+R(3322) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+R(3323) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+R(3324) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+R(3325) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+R(3326) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+R(3327) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+R(3328) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+  permutations took 65.4 min ( 100 / 100 valid )
+
+=== Fitting MALE model ===
+
+=== [ MALE ] n = 23 | tuning keepX over full feature space ( 18333 genes, 596166 CpGs ) ===
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+
+You have provided a sequence of keepX of length: 2 for block expression and 2 for block methylation.
+This results in 4 models being fitted for each component and each nrepeat, this may take some time to run, be patient!
+R(5876) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+R(5899) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+  tuning took 2.9 min
+  chosen keepX: expression=[20,20]; methylation=[100,20] 
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+  running exact LOOCV ( 23 folds) ...
+R(6063) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+R(6064) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+R(6065) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+R(6066) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+R(6067) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+R(6068) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+R(6069) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+R(6070) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+  LOOCV took 2 min | observed LOOCV BER (comp 2 ): 0.223 
+R(6202) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+R(6203) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+R(6204) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+  running 100 label permutations ( 3 -fold CV each, 8 cores) ...
+R(6217) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+R(6218) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+R(6219) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+R(6220) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+R(6221) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+R(6222) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+R(6223) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+R(6224) MallocStackLogging: can't turn off malloc stack logging because it was not enabled.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+Design matrix has changed to include Y; each block will be
+            linked to Y.
+  permutations took 20.2 min ( 100 / 100 valid )
+
+=== FINAL PREDICTIVE PERFORMANCE (full feature space, tuned sparse DIABLO) ===
+      sex     n keepX_expression keepX_methylation n_genes_selected
+   <char> <int>           <char>            <char>            <int>
+1: Female    56           20,100            20,100              120
+2:   Male    23            20,20            100,20               40
+   n_cpgs_selected observed_LOOCV_BER observed_Mfold_BER null_mean_BER
+             <int>              <num>              <num>         <num>
+1:             120          0.5338442          0.4980843     0.5062069
+2:             120          0.2234848          0.5189394     0.5207197
+   null_sd_BER perm_pvalue n_valid_perms
+         <num>       <num>         <int>
+1:  0.07335495   0.4752475           100
+2:  0.12506949   0.4059406           100
+
+=== TOP 20 FEMALE component-1 features ===
+       sex       block         feature      comp1 comp2
+    <char>      <char>          <char>      <num> <num>
+ 1: FEMALE methylation      cg26365776  0.5750751     0
+ 2: FEMALE  expression ENSG00000145217  0.5247744     0
+ 3: FEMALE  expression ENSG00000124780  0.5163165     0
+ 4: FEMALE  expression ENSG00000096696  0.4522693     0
+ 5: FEMALE methylation      cg03160005 -0.4165993     0
+ 6: FEMALE methylation      cg12594366  0.3315932     0
+ 7: FEMALE methylation      cg24189304  0.2882820     0
+ 8: FEMALE methylation      cg14756488  0.2485037     0
+ 9: FEMALE methylation      cg14199570  0.2469739     0
+10: FEMALE  expression ENSG00000156970 -0.2407839     0
+11: FEMALE  expression ENSG00000106070 -0.2340654     0
+12: FEMALE methylation      cg16084822  0.2332757     0
+13: FEMALE  expression ENSG00000099251  0.2101567     0
+14: FEMALE  expression ENSG00000234493  0.1914430     0
+15: FEMALE methylation      cg12544243  0.1613667     0
+16: FEMALE methylation      cg06251791  0.1455631     0
+17: FEMALE methylation      cg17169015 -0.1377131     0
+18: FEMALE methylation      cg08541601  0.1371333     0
+19: FEMALE methylation      cg04645160  0.1293042     0
+20: FEMALE methylation      cg20500404  0.1096940     0
+       sex       block         feature      comp1 comp2
+    <char>      <char>          <char>      <num> <num>
+
+=== TOP 20 MALE component-1 features ===
+       sex       block         feature      comp1 comp2
+    <char>      <char>          <char>      <num> <num>
+ 1:   MALE  expression ENSG00000175054  0.5313640     0
+ 2:   MALE  expression ENSG00000162191 -0.4357833     0
+ 3:   MALE  expression ENSG00000213533  0.4273589     0
+ 4:   MALE  expression ENSG00000165609  0.3199594     0
+ 5:   MALE methylation      cg24496237 -0.3194297     0
+ 6:   MALE methylation      cg21828173 -0.2926154     0
+ 7:   MALE methylation      cg27067216 -0.2789452     0
+ 8:   MALE methylation      cg24974611 -0.2239007     0
+ 9:   MALE methylation      cg21588613 -0.2238678     0
+10:   MALE  expression ENSG00000259343 -0.2236912     0
+11:   MALE methylation      cg17166858 -0.2226271     0
+12:   MALE methylation      cg02760103 -0.2187706     0
+13:   MALE methylation      cg17081914 -0.2175149     0
+14:   MALE  expression ENSG00000182158  0.2041722     0
+15:   MALE methylation      cg12997292 -0.1926189     0
+16:   MALE  expression ENSG00000143442  0.1847447     0
+17:   MALE methylation      cg04517738 -0.1781420     0
+18:   MALE methylation      cg15281505 -0.1645295     0
+19:   MALE  expression ENSG00000047644  0.1639595     0
+20:   MALE methylation      cg09288844 -0.1633525     0
+       sex       block         feature      comp1 comp2
+    <char>      <char>          <char>      <num> <num>
+
+
+================= SUMMARY =================
+FEMALE (n=56): 120 genes + 120 CpGs selected | LOOCV BER=0.534 | perm p=0.4752 (100 perms)
+MALE   (n=23): 40 genes + 120 CpGs selected | LOOCV BER=0.223 | perm p=0.4059 (100 perms)
+
+All results written to: /Users/swetarai/THESIS_SWETA_28_MAY/Thesis_chapters/Research_05_multiomics_sexstratified/results 
+Done.
