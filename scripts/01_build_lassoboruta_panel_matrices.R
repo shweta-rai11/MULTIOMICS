@@ -14,31 +14,21 @@ suppressMessages({
 
 rawdir <- "/Users/swetarai/THESIS_SWETA_28_MAY/Thesis_chapters/Research_05_multiomics_sexstratified/data/raw"
 outdir <- "/Users/swetarai/THESIS_SWETA_28_MAY/Thesis_chapters/Research_05_multiomics_sexstratified/data"
+paneldir <- file.path(outdir, "panels")
 dir.create(outdir, recursive = TRUE, showWarnings = FALSE)
 
 ## ---------------------------------------------------------------------
-## Candidate panels (LASSO union Boruta; both MR-pool stages for tx)
+## Candidate panels (LASSO union Boruta; both MR-pool stages for tx) --
+## single source of truth in data/panels/, see data/panels/README.md
 ## ---------------------------------------------------------------------
+read_panel <- function(f) readLines(file.path(paneldir, f))
 tx_genes <- list(
-  FEMALE = c("BRD2","C6orf136","CDC37","ESYT1","FCGR2B","GNL1","IKZF3","KLF2","LAX1",
-             "LPCAT2","MED1","NCOA5","PGAP3","PHF19","SH2B1","SMARCC2","VPS52","WDR46","ZNF785"),
-  MALE   = c("AIF1","AP4B1","BRD2","C6orf136","CDC37","CSNK2B","DAXX","ESYT1","HLA-DMA",
-             "HLA-DRB1","IKZF3","INPP5B","KLF2","LPCAT2","MED1","NCOA5","PGAP3","PHF19",
-             "SMARCC2","TAB1","VPS52","WDR46","ZNF785")
+  FEMALE = read_panel("tx_panel_female.txt"),
+  MALE   = read_panel("tx_panel_male.txt")
 )
 meth_cpgs <- list(
-  FEMALE = c("cg21740204","cg10437627","cg26793226","cg15478005","cg12089985","cg08212230",
-             "cg00322319","cg02120739","cg19157140","cg25598086","cg20639658","cg18924222",
-             "cg14521995","cg08134829","cg00515161","cg25379161","cg22373079","cg00462311",
-             "cg19769967","cg06081153","cg15585670","cg11029501","cg27134147","cg07111501",
-             "cg22603934","cg20372689","cg24098302","cg12103840","cg00040380","cg07871324",
-             "cg21254083","cg13531509","cg05567294","cg21756465","cg05264454","cg24225147",
-             "cg05013250","cg16328540","cg17484629","cg03039025","cg21284119","cg26775843"),
-  MALE   = c("cg14004673","cg15643574","cg22560837","cg23881902","cg10186232","cg19657380",
-             "cg06999776","cg27301343","cg17484629","cg21682474","cg26976390","cg13756768",
-             "cg05966045","cg01812337","cg13084049","cg17577923","cg14199455","cg27310251",
-             "cg03967346","cg07794698","cg08725962","cg09942741","cg04017116","cg15607449",
-             "cg26760793","cg02397686","cg24702253","cg08847132")
+  FEMALE = read_panel("meth_panel_female.txt"),
+  MALE   = read_panel("meth_panel_male.txt")
 )
 cat("Panel sizes: Female", length(tx_genes$FEMALE), "genes /", length(meth_cpgs$FEMALE), "CpGs |",
     "Male", length(tx_genes$MALE), "genes /", length(meth_cpgs$MALE), "CpGs\n")
