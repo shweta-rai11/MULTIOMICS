@@ -1,0 +1,7 @@
+# Large, fully-reproducible intermediate matrices (regenerate via the
+# numbered scripts/ pipeline with fixed seeds; not worth versioning at
+# multi-hundred-MB to GB size). Raw GEO downloads and small summary
+# tables/figures/panels remain tracked.
+data/processed/methylation_qc.rds
+data/processed/methylation_beta_PBMC_patient_by_cpg.csv
+data/processed/methylation_Mvalue_PBMC_patient_by_cpg.csv
