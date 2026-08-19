@@ -15,6 +15,7 @@
 #   biologically interpretable regional signal.
 
 suppressMessages({
+  library(S4Vectors)   # needed to subset the S4 DataFrame saved in methylation_qc.rds
   library(dplyr)
   library(tidyr)
   library(stringr)
@@ -25,7 +26,10 @@ suppressMessages({
 set.seed(1)
 qc <- readRDS("data/processed/methylation_qc.rds")
 mval <- qc$mval          # CpG x patient
-ann  <- qc$annotation     # aligned to same CpG order as mval's rows... verify below
+ann  <- as.data.frame(qc$annotation)
+# re-index defensively by rowname match rather than assuming row order is
+# preserved through the QC script's subsetting chain
+ann <- ann[match(rownames(mval), rownames(ann)), ]
 stopifnot(identical(rownames(mval), rownames(ann)))
 
 # --- parse the semicolon-delimited parallel gene-name / gene-region lists --
@@ -55,62 +59,37 @@ cat("CpG-gene-region rows:", nrow(cpg_gene), "| unique genes:", n_distinct(cpg_g
 
 promoter_regions <- c("TSS200", "TSS1500", "5'UTR", "1stExon")
 
-# --- Level 2: promoter-level gene summary -----------------------------------
+# Vectorized gene-level aggregation via sparse indicator-matrix multiplication
+# (genes x cpgs) %*% (cpgs x patients) -- avoids an R-level for-loop over
+# tens of thousands of genes, which does not scale at 664k-CpG x 25k-gene size.
+suppressMessages(library(Matrix))
+aggregate_by_gene <- function(cpg_gene_pairs, mval) {
+  cpg_gene_pairs <- cpg_gene_pairs %>% filter(cpg %in% rownames(mval))
+  if (nrow(cpg_gene_pairs) == 0) return(NULL)
+  gene_f <- factor(cpg_gene_pairs$gene)
+  cpg_idx <- match(cpg_gene_pairs$cpg, rownames(mval))
+  ind <- sparseMatrix(i = as.integer(gene_f), j = cpg_idx,
+                       dims = c(nlevels(gene_f), nrow(mval)),
+                       dimnames = list(levels(gene_f), rownames(mval)))
+  gene_sum <- as.matrix(ind %*% mval)          # genes x patients
+  gene_n <- Matrix::rowSums(ind)                # CpGs contributing per gene
+  gene_sum / gene_n
+}
+
 cat("\nBuilding Level 2 (promoter-level) gene summary...\n")
 promoter_cpgs <- cpg_gene %>% filter(region %in% promoter_regions) %>% distinct(cpg, gene)
-genes_with_promoter <- promoter_cpgs %>% count(gene, name = "n_promoter_cpgs")
-
-promoter_matrix <- function() {
-  gene_list <- unique(promoter_cpgs$gene)
-  out <- matrix(NA_real_, nrow = length(gene_list), ncol = ncol(mval),
-                dimnames = list(gene_list, colnames(mval)))
-  split_cpgs <- split(promoter_cpgs$cpg, promoter_cpgs$gene)
-  for (g in gene_list) {
-    cpgs <- intersect(split_cpgs[[g]], rownames(mval))
-    if (length(cpgs) == 0) next
-    out[g, ] <- if (length(cpgs) == 1) mval[cpgs, ] else colMeans(mval[cpgs, , drop = FALSE], na.rm = TRUE)
-  }
-  out
-}
-promoter_mval <- promoter_matrix()
+promoter_mval <- aggregate_by_gene(promoter_cpgs, mval)
 cat("Promoter-level gene x patient matrix:", nrow(promoter_mval), "genes\n")
 
-# --- Level 3: gene-level (ALL CpGs regardless of region) --------------------
 cat("\nBuilding Level 3 (gene-level, all CpGs) summary...\n")
 all_gene_cpgs <- cpg_gene %>% distinct(cpg, gene)
-gene_matrix <- function() {
-  gene_list <- unique(all_gene_cpgs$gene)
-  out <- matrix(NA_real_, nrow = length(gene_list), ncol = ncol(mval),
-                dimnames = list(gene_list, colnames(mval)))
-  split_cpgs <- split(all_gene_cpgs$cpg, all_gene_cpgs$gene)
-  for (g in gene_list) {
-    cpgs <- intersect(split_cpgs[[g]], rownames(mval))
-    if (length(cpgs) == 0) next
-    out[g, ] <- if (length(cpgs) == 1) mval[cpgs, ] else colMeans(mval[cpgs, , drop = FALSE], na.rm = TRUE)
-  }
-  out
-}
-gene_mval_all <- gene_matrix()
+gene_mval_all <- aggregate_by_gene(all_gene_cpgs, mval)
 cat("Gene-level (all-CpG) matrix:", nrow(gene_mval_all), "genes\n")
 
-# --- Level 4: region-stratified (Island-relation x gene) --------------------
 cat("\nBuilding Level 4 (CpG-island-relation-stratified) summary for promoter CpGs...\n")
-promoter_island <- cpg_gene %>% filter(region %in% promoter_regions) %>% distinct(cpg, gene, island_rel)
-region_matrix <- function(island_filter) {
-  sub <- promoter_island %>% filter(island_rel == island_filter)
-  gene_list <- unique(sub$gene)
-  if (length(gene_list) == 0) return(NULL)
-  out <- matrix(NA_real_, nrow = length(gene_list), ncol = ncol(mval),
-                dimnames = list(gene_list, colnames(mval)))
-  split_cpgs <- split(sub$cpg, sub$gene)
-  for (g in gene_list) {
-    cpgs <- intersect(split_cpgs[[g]], rownames(mval))
-    if (length(cpgs) == 0) next
-    out[g, ] <- if (length(cpgs) == 1) mval[cpgs, ] else colMeans(mval[cpgs, , drop = FALSE], na.rm = TRUE)
-  }
-  out
-}
-promoter_island_mval <- region_matrix("Island")
+promoter_island <- cpg_gene %>% filter(region %in% promoter_regions, island_rel == "Island") %>%
+  distinct(cpg, gene)
+promoter_island_mval <- aggregate_by_gene(promoter_island, mval)
 cat("Promoter-Island-only gene matrix:", nrow(promoter_island_mval), "genes\n")
 
 # --- save all levels ---------------------------------------------------------
