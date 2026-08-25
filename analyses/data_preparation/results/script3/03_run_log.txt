@@ -1,0 +1,62 @@
+Warning messages:
+1: package ‘data.table’ was built under R version 4.4.3 
+2: package ‘dplyr’ was built under R version 4.4.3 
+3: package ‘readr’ was built under R version 4.4.3 
+
+===== Script 03: methylation QC and normalization =====
+[1/6] 80 matched patients with methylation data (from script 01).
+[2/6] Reading GSE138653_MatrixProcessed_Raw.csv.gz (beta values + detection p)...
+      866297 probes x 80 samples loaded.
+            used   (Mb) gc trigger   (Mb) limit (Mb)  max used   (Mb)
+Ncells   1491823   79.7    2831685  151.3         NA   1497269   80.0
+Vcells 142849849 1089.9  427823909 3264.1      16384 364606332 2781.8
+[3/6] Detection p-value QC...
+      OK: no samples exceed the detection-failure threshold.
+      847489/866297 probes retained after per-probe detection filtering (threshold: fail in <=1% of samples).
+[4/6] Cross-checking provided beta against raw-signal-derived beta (subsample)...
+      Mean |beta_recomputed - beta_provided| across 5 sampled patients x 2000 probes: 0.0000 (standard Illumina formula M/(M+U+100))
+            used   (Mb) gc trigger   (Mb) limit (Mb)  max used   (Mb)
+Ncells   1497530   80.0    2831685  151.3         NA   1606884   85.9
+Vcells 142928575 1090.5  427823909 3264.1      16384 427555270 3262.0
+[5/6] Computing M-values (clipped beta to avoid +/-Inf)...
+[6/6] Summary
+# A tibble: 1 × 8
+  n_probes_raw n_probes_retained n_samples_raw n_samples_retained n_female
+         <int>             <int>         <int>              <int>    <int>
+1       866297            847489            80                 80       56
+# ℹ 3 more variables: n_male <int>, mean_sample_detection_fail_rate <dbl>,
+#   mean_beta_reconstruction_error <dbl>
+
+Outputs: data/processed/methylation_qc.rds, methylation_beta_PBMC_patient_by_cpg.csv, methylation_Mvalue_PBMC_patient_by_cpg.csv, results/tables/Methylation_QC_summary.csv
+=== Script 03 (methylation QC/normalization) complete ===
+Warning messages:
+1: package ‘ggplot2’ was built under R version 4.4.3 
+2: package ‘tidyr’ was built under R version 4.4.3 
+
+===== Script 03 publication figures (Frontiers in Immunology grayscale format) =====
+[Figure 1/9] Per-sample detection failure rate (all patients)...
+[Figure 2/9] Per-probe detection failure rate distribution (all probes)...
+Warning messages:
+1: In scale_y_log10() : log-10 transformation introduced infinite values.
+2: Removed 60 rows containing missing values or values outside the scale range
+(`geom_bar()`). 
+[Figure 3/9] Beta cross-check: recomputed - provided error distribution...
+Warning message:
+Removed 29 rows containing non-finite outside the scale range (`stat_bin()`). 
+[Figure 4/9] Distribution shape: beta vs M-value...
+Warning message:
+Removed 496 rows containing non-finite outside the scale range (`stat_bin()`). 
+[Figure 5/9] Mean-variance relationship: beta vs M-value...
+`geom_smooth()` using formula = 'y ~ x'
+Warning messages:
+1: Removed 834 rows containing non-finite outside the scale range
+(`stat_smooth()`). 
+2: Removed 834 rows containing missing values or values outside the scale range
+(`geom_point()`). 
+[Figure 6/9] Per-sample beta-value density curves...
+[Figure 7/9] Sample-sample correlation heatmap (M-values)...
+[Figure 8/9] PCA (M-values) colored by response, shaped by sex...
+[Figure 9/9] PCA (M-values) colored by treatment, shaped by sex...
+
+Outputs: results/script3/Figure1-9_*.jpg (600 dpi, RGB, max width 18 cm = 180 mm per Frontiers in Immunology 2-column spec)
+=== Script 03 publication figures complete ===

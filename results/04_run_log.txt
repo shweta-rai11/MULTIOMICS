@@ -1,0 +1,37 @@
+Warning messages:
+1: package ‘dplyr’ was built under R version 4.4.3 
+2: package ‘tidyr’ was built under R version 4.4.3 
+3: package ‘readr’ was built under R version 4.4.3 
+
+===== Script 04: methylation CpG-to-gene annotation (spec section 8) =====
+[1/3] 847489 QC-passing probes (from script 03) to annotate.
+      WARNING: 405/847489 QC-passing probes are absent from the ilm10b4.hg19 manifest (deprecated/remapped IDs) and are dropped from the annotation table.
+[2/3] Expanding semicolon-delimited multi-gene/multi-region annotations (vectorized)...
+      603255/847084 probes have >=1 gene annotation; 243829 are intergenic (Gene = NA).
+      1011156 total CpG-gene-region rows (probes with multiple gene/region entries expanded).
+[3/3] Writing outputs...
+# A tibble: 6 × 2
+  Island  n_probes
+  <chr>      <int>
+1 OpenSea   476259
+2 Island    159400
+3 N_Shore    81413
+4 S_Shore    69471
+5 N_Shelf    31393
+6 S_Shelf    29148
+
+Outputs: data/processed/methylation_cpg_annotation.rds, results/tables/Table2_cpg_gene_annotation.csv (1011156 rows)
+=== Script 04 (CpG-gene annotation) complete ===
+Warning message:
+package ‘ggplot2’ was built under R version 4.4.3 
+
+===== Script 04 publication figures (Frontiers in Immunology grayscale format) =====
+[Figure 1/6] Genomic region distribution (UCSC_RefGene_Group)...
+[Figure 2/6] Relation-to-CpG-island distribution...
+[Figure 3/6] Genomic region x CpG-island relation cross-tabulation...
+[Figure 4/6] Number of distinct genes annotated per CpG probe...
+[Figure 5/6] Chromosome distribution of annotated probes...
+[Figure 6/6] Number of CpGs annotated per gene (distribution)...
+
+Outputs: results/script4/Figure1-6_*.jpg (600 dpi, RGB, max width 18 cm = 180 mm per Frontiers in Immunology 2-column spec)
+=== Script 04 publication figures complete ===

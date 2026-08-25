@@ -1,0 +1,54 @@
+Warning messages:
+1: package ‘dplyr’ was built under R version 4.4.3 
+2: package ‘tidyr’ was built under R version 4.4.3 
+3: package ‘readr’ was built under R version 4.4.3 
+4: package ‘ggplot2’ was built under R version 4.4.3 
+
+===== Script 01: patient/sample matching table (spec sections 3-4) =====
+[1/5] Parsing GSE138746 RNA-seq series matrix...
+      240 RNA samples declared in series matrix; cell types: 80=CD14, 80=CD4, 80=PBMC
+      WARNING: 5 RNA sample(s) declared in the series matrix are absent from the actual count matrix file and will be marked unavailable:
+# A tibble: 5 × 3
+  sample_title cell_type numeric_index
+  <chr>        <chr>             <int>
+1 PBMC_A_g_09  PBMC                  9
+2 CD14_E_g_32  CD14                 32
+3 CD14_E_g_39  CD14                 39
+4 CD4_E_g_32   CD4                  32
+5 CD4_A_m_63   CD4                  63
+      OK: studysubjectid/sex/drug/response identical across cell types within each numeric index.
+      80 unique RNA patients after consistency filtering.
+[2/5] Parsing GSE138653 methylation header...
+      80 methylation samples parsed (all PBMC, no CD14/CD4 methylation available).
+[3/5] Reconciling RNA and methylation patient indices...
+      OK: all overlapping RNA-methylation index pairs agree on sex, drug, response, and age.
+      Matched (both layers, cross-validated): 80 patients
+      RNA-only (no methylation): 0 patients
+      Methylation-only (no RNA): 0 patients
+[4/5] Assembling patient_sample_matching_table...
+[5/5] Summary
+# A tibble: 1 × 9
+  n_matched n_female n_male n_responder n_nonresponder n_pbmc_rna n_cd14_rna
+      <int>    <int>  <int>       <int>          <int>      <int>      <int>
+1        80       56     24          39             41         79         78
+# ℹ 2 more variables: n_cd4_rna <int>, n_all_three_celltypes <int>
+
+Outputs written:
+  metadata/patient_sample_matching_table.csv (n=80 matched patients)
+  metadata/rna_only_unmatched_samples.csv (n=0)
+  metadata/methylation_only_unmatched_samples.csv (n=0)
+  results/tables/Table1_patient_sample_matching.csv
+  data/processed/patient_matching_master.rds
+=== Script 01 (patient/sample matching) complete ===
+
+===== Publication figures (Frontiers in Immunology grayscale format) =====
+[Figure 1/7] Cohort flow diagram...
+[Figure 2/7] Sex x treatment x response distribution...
+[Figure 3/7] Age distribution...
+[Figure 4/7] Data availability panel...
+[Figure 5/7] Serostatus distribution...
+[Figure 6/7] Smoking status distribution...
+[Figure 7/7] Combined cohort-characteristics panel...
+
+Outputs: results/script1/Figure1-7_*.{tiff,jpg} (600 dpi, RGB, Frontiers in Immunology grayscale format)
+=== Script 01 figures complete ===

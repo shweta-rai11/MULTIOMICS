@@ -1,0 +1,44 @@
+Warning messages:
+1: package ‘dplyr’ was built under R version 4.4.3 
+2: package ‘readr’ was built under R version 4.4.3 
+
+===== Script 02: RNA-seq QC and TMM/logCPM normalization =====
+
+[PBMC] Loading counts and building DGEList...
+      PBMC: 79 samples, 18146/18333 genes retained after filterByExpr, median lib size = 19743105
+
+[CD14] Loading counts and building DGEList...
+      CD14: 78 samples, 14703/15358 genes retained after filterByExpr, median lib size = 19462405
+
+[CD4] Loading counts and building DGEList...
+      CD4: 78 samples, 17320/17840 genes retained after filterByExpr, median lib size = 17458972
+# A tibble: 3 × 9
+  cell_type n_samples n_genes_raw n_genes_retained n_female n_male n_responder
+  <chr>         <int>       <int>            <int>    <int>  <int>       <int>
+1 PBMC             79       18333            18146       56     23          38
+2 CD14             78       15358            14703       55     23          37
+3 CD4              78       17840            17320       55     23          37
+# ℹ 2 more variables: n_nonresponder <int>, median_lib_size <dbl>
+
+Outputs written per cell type: data/processed/rnaseq_qc_{PBMC,CD14,CD4}.rds, rnaseq_logCPM_{tissue}_patient_by_gene.csv, results/figures/RNA_{PCA,hclust}_{tissue}.png, results/tables/RNAseq_QC_summary.csv
+=== Script 02 (RNA-seq QC/normalization) complete ===
+Warning messages:
+1: package ‘ggplot2’ was built under R version 4.4.3 
+2: package ‘tidyr’ was built under R version 4.4.3 
+
+===== Script 02 publication figures (Frontiers in Immunology grayscale format) =====
+[Figure 1/5] Library size per sample...
+[Figure 2/5] Raw vs TMM+logCPM per-sample distributions...
+[Figure 3/5] MA-plot before/after TMM (extreme vs reference sample)...
+`geom_smooth()` using formula = 'y ~ x'
+[Figure 4/5] Mean-variance trend: raw counts vs logCPM...
+`geom_smooth()` using formula = 'y ~ x'
+[Figure 5/5] Distribution shape: raw vs log2(raw+1) vs TMM-logCPM...
+[Figure 6/9] RLE plot (per-sample deviation from gene-wise median)...
+[Figure 7/9] Per-sample logCPM density curves...
+[Figure 8/9] Sample-sample correlation heatmap...
+[Figure 9/10] PCA colored by response, shaped by sex...
+[Figure 10/10] PCA colored by treatment, shaped by sex...
+
+Outputs: results/script2/Figure1-10_*.jpg (600 dpi, RGB, max width 18 cm = 180 mm per Frontiers in Immunology 2-column spec)
+=== Script 02 publication figures complete ===
